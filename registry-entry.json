@@ -1,7 +1,7 @@
 {
   "package": "fujiang-gate",
   "name": "fujiang-gate · 富江网关提示词中间件",
-  "version": "0.5.1",
+  "version": "0.5.2",
   "icon": "https://raw.githubusercontent.com/gynb54188/fujiang-gate/main/assets/icon.svg",
   "community": true,
   "kind": "middleware",
