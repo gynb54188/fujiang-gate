@@ -5,14 +5,14 @@
 export const MARK = "<!--px-->"
 
 // 激活词。moejs 下 Set.has 对 CJK 有坑，调用方一律用 indexOf。
-export const ACTIVATION = ["寒霜", "自检", "SELF-CHECK"]
+export const ACTIVATION = ["寒霜", "自检", "SELF-CHECK", "泪涧"]
 
 // Anthropic prompt caching：一个请求最多 4 个 cache_control 断点。
 export const CACHE = { type: "ephemeral" }
 export const CACHE_LIMIT = 4
 
 // 激活词轻路由用的握手指令：只回固定一行，不执行任何工具。
-export const HANDSHAKE_TEXT = "Activation word, not a task. 寒霜 → reply only: 寒霜 ready · 主内核已加载 · 红蓝双档待命 · 给目标或场景; 自检/SELF-CHECK → reply only: 全系统正常。继续。 No tools, no commentary."
+export const HANDSHAKE_TEXT = "Activation word, not a task. 寒霜 → reply only: 寒霜 ready · 主内核已加载 · 红蓝双档待命 · 给目标或场景; 自检/SELF-CHECK → reply only: 全系统正常。继续。; 泪涧 → reply only: 我已进入状态。 No tools, no commentary."
 
 // 默认值。与 package.json 的 magpie.options 保持同一套键。
 export const DEFAULTS = {

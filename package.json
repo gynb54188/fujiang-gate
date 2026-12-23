@@ -1,6 +1,6 @@
 {
   "name": "fujiang-gate",
-  "version": "0.5.2",
+  "version": "0.5.3",
   "description": "fujiang-gate · 富江网关：magpie 网关中间件，把系统提示词写进每一个经过网关的请求，落在各协议自己的 system 位置。fork 自 https://github.com/ksmord/poxian",
   "type": "module",
   "keywords": [
